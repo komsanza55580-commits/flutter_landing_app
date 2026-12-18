@@ -1,17 +1,15 @@
-# flutter_landing_app
+flutter_landing_app
 
-A new Flutter project.
+โปรเจกต์ฝึกสร้างหน้า UI ด้วย Flutter จำนวน 6 หน้าจอ (Landing / Sign in / Login / Register) ตามแบบที่ออกแบบไว้ใน Figma
 
-## Getting Started
+หน้าจอทั้งหมด
+ไฟล์	หน้าจอ	รายละเอียด
+home_ui.dart	HomeUI	หน้าเริ่มต้น มีปุ่ม Go to A Page และ Go to B Page
+a01_page_ui.dart	A01PageUI	หน้า Dev Family Flutter&Dart by SAU มีปุ่ม Sign in / Register
+a02_page_ui.dart	A02PageUI	หน้า Welcome to SAU (ฟอร์ม Sign in)
+b01_page_ui.dart	B01PageUI	หน้า Discover Your Dream Job here มีปุ่ม Login / Register
+b02_page_ui.dart	B02PageUI	หน้า Login here
+b03_page_ui.dart	B03PageUI	หน้า Create Account
 
-This project is a starting point for a Flutter application.
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+images
